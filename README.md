@@ -8,7 +8,7 @@
 
 <p align="center">
   <a href="https://github.com/anascs12/ai-research-radar">
-    <img height="72" src="./assets/radar-project.svg" alt="Open the AI Research Radar project">
+    <img height="72" src="./assets/radar-project.svg?v=3" alt="Open the AI Research Radar project">
   </a>
 </p>
 
@@ -18,7 +18,7 @@
   <sub>LLM-agent papers grew 4.6× in share; about 23% of AI papers now mention agents.</sub>
 </p>
 
-<p align="center"><a href="https://github.com/anascs12/life-expectancy-insights"><img width="228" src="./assets/project-life-expectancy.svg" alt="Open What Drives Life Expectancy?"></a>&nbsp;<a href="https://github.com/anascs12/local-biz"><img width="228" src="./assets/project-localbiz.svg" alt="Open LocalBiz AI"></a>&nbsp;<a href="https://github.com/anascs12/builtIMS"><img width="228" src="./assets/project-buildims.svg" alt="Open BuildIMS"></a></p>
+<p align="center"><a href="https://github.com/anascs12/life-expectancy-insights"><img width="228" src="./assets/project-life-expectancy.svg?v=3" alt="Open What Drives Life Expectancy?"></a>&nbsp;<a href="https://github.com/anascs12/local-biz"><img width="228" src="./assets/project-localbiz.svg?v=3" alt="Open LocalBiz AI"></a>&nbsp;<a href="https://github.com/anascs12/builtIMS"><img width="228" src="./assets/project-buildims.svg?v=3" alt="Open BuildIMS"></a></p>
 
 <br />
 
@@ -26,7 +26,7 @@
 
 An 8-phase privacy scanner that detects hidden cameras and trackers — WiFi, Bluetooth, infrared — with a desktop app, Android app and a curated spy-device database.
 
-<p align="center"><a href="https://github.com/anascs12/spyguard"><img src="https://img.shields.io/badge/SpyGuard-View_Project-blue?style=for-the-badge&logo=github" alt="Open SpyGuard"></a></p>
+<p align="center"><a href="https://github.com/anascs12/spyguard"><img width="228" src="./assets/spyguard.svg?v=3" alt="Open SpyGuard"></a></p>
 
 <br />
 
@@ -44,4 +44,4 @@ A new 1–3 day PM2.5 forecast for four cities, every morning.
 
 It beats "same as today" by 21–31% in smog season.
 
-<p align="center"><a href="https://anascs12.github.io/pakistan-smog-forecast/"><img width="228" src="./assets/smog-live.svg" alt="Open today's smog forecast"></a>&nbsp;<a href="https://github.com/anascs12/pakistan-smog-forecast"><img width="228" src="./assets/smog-repo.svg" alt="View the Pakistan Smog Forecast repository"></a></p>
+<p align="center"><a href="https://anascs12.github.io/pakistan-smog-forecast/"><img width="228" src="./assets/smog-live.svg?v=3" alt="Open today's smog forecast"></a>&nbsp;<a href="https://github.com/anascs12/pakistan-smog-forecast"><img width="228" src="./assets/smog-repo.svg?v=3" alt="View the Pakistan Smog Forecast repository"></a></p>
